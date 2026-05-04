@@ -1,0 +1,104 @@
+{
+  "id": "generic-parser-example",
+  "mapName": "DFH Stadium",
+  "players": [
+    { "id": "p1", "name": "You", "team": "blue", "isSelf": true },
+    { "id": "p2", "name": "Mate", "team": "blue" },
+    { "id": "p3", "name": "Opp", "team": "orange" }
+  ],
+  "frames": [
+    {
+      "frame": 0,
+      "time": 0,
+      "ball": {
+        "location": { "x": 0, "y": -1000, "z": 93 },
+        "velocity": { "x": 0, "y": 400, "z": 0 }
+      },
+      "cars": [
+        {
+          "id": "p1",
+          "location": { "x": 0, "y": -1400, "z": 17 },
+          "velocity": { "x": 0, "y": 900, "z": 0 },
+          "rotation": { "x": 0, "y": 0, "z": 0 },
+          "boost": 45
+        },
+        {
+          "id": "p2",
+          "location": { "x": 900, "y": 200, "z": 17 },
+          "velocity": { "x": 0, "y": 500, "z": 0 },
+          "rotation": { "x": 0, "y": 0.2, "z": 0 },
+          "boost": 60
+        },
+        {
+          "id": "p3",
+          "location": { "x": -700, "y": 1200, "z": 17 },
+          "velocity": { "x": 0, "y": -600, "z": 0 },
+          "rotation": { "x": 0, "y": 3.1, "z": 0 },
+          "boost": 50
+        }
+      ]
+    },
+    {
+      "frame": 20,
+      "time": 0.66,
+      "ball": {
+        "location": { "x": 0, "y": -960, "z": 120 },
+        "velocity": { "x": 0, "y": 1900, "z": 210 }
+      },
+      "cars": [
+        {
+          "id": "p1",
+          "location": { "x": 0, "y": -980, "z": 70 },
+          "velocity": { "x": 0, "y": 1200, "z": 140 },
+          "rotation": { "x": -0.12, "y": 0, "z": 0.04 },
+          "boost": 31
+        },
+        {
+          "id": "p2",
+          "location": { "x": 800, "y": 680, "z": 17 },
+          "velocity": { "x": 0, "y": 600, "z": 0 },
+          "rotation": { "x": 0, "y": 0.2, "z": 0 },
+          "boost": 55
+        },
+        {
+          "id": "p3",
+          "location": { "x": -600, "y": 800, "z": 17 },
+          "velocity": { "x": 0, "y": -600, "z": 0 },
+          "rotation": { "x": 0, "y": 3.1, "z": 0 },
+          "boost": 45
+        }
+      ]
+    },
+    {
+      "frame": 40,
+      "time": 1.33,
+      "ball": {
+        "location": { "x": 120, "y": 420, "z": 180 },
+        "velocity": { "x": 260, "y": 1600, "z": 120 }
+      },
+      "cars": [
+        {
+          "id": "p1",
+          "location": { "x": 80, "y": -300, "z": 17 },
+          "velocity": { "x": 80, "y": 700, "z": 0 },
+          "rotation": { "x": 0, "y": 0.1, "z": 0 },
+          "boost": 25
+        },
+        {
+          "id": "p2",
+          "location": { "x": 700, "y": 1100, "z": 17 },
+          "velocity": { "x": 0, "y": 700, "z": 0 },
+          "rotation": { "x": 0, "y": 0.1, "z": 0 },
+          "boost": 48
+        },
+        {
+          "id": "p3",
+          "location": { "x": -420, "y": 900, "z": 17 },
+          "velocity": { "x": 0, "y": -600, "z": 0 },
+          "rotation": { "x": 0, "y": 3.1, "z": 0 },
+          "boost": 38
+        }
+      ]
+    }
+  ]
+}
